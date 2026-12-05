@@ -10,7 +10,6 @@ Live: https://level3project-xi.vercel.app
 - **Memory** — a card matching game.
 - **Tic-Tac-Toe** — two players on the same screen.
 - **Reaction** — click as soon as the colour changes.
-- **Kidcalc** — a small calculator page I added for younger kids.
 
 Best scores are saved in the browser, so they stay after a refresh.
 
